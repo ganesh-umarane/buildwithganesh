@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Eclipse • Ganesh</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#040b0a;color:#effff6;font:16px Arial,sans-serif}a{color:inherit;text-decoration:none}nav,footer{position:absolute;width:100%;display:flex;align-items:center;justify-content:space-between;padding:4vh 6vw;z-index:2}nav{top:0}footer{bottom:0}nav a,button{font:inherit;color:inherit;background:#071511;border:1px solid #83aa98;border-radius:40px;padding:12px 20px;cursor:pointer}small,footer{font:12px monospace;letter-spacing:.13em;text-transform:uppercase}section{height:230svh}header{position:sticky;top:0;height:100svh;overflow:hidden;background:radial-gradient(circle at center,#185e48,#040b0a 68%)}
+canvas{position:absolute;inset:0;width:100%;height:100%}article{position:absolute;text-align:center;bottom:14%;width:100%;text-shadow:0 3px 25px #000}h1{font:normal clamp(42px,12vw,19vh)/1 Georgia;letter-spacing:.06em;margin:12px 0}main{padding:12vh 7vw;max-width:1300px;margin:auto}h2{font:normal clamp(44px,8vw,105px)/1 Georgia;margin:30px 0}main a{display:flex;justify-content:space-between;border-top:1px solid #40564b;padding:30px 0;font-size:clamp(22px,4vw,50px)}a:hover,button:hover,small{color:#92ffc3}p{line-height:1.6;max-width:470px;color:#c0d9cd;margin-bottom:50px}i{font:14px monospace;align-self:center}
+@media(prefers-reduced-motion:reduce){section{height:100svh}footer{display:none}}
+</style>
+<section><header><canvas aria-hidden="true"></canvas><nav><b>◐ &nbsp; Ganesh</b><a href="#work">Projects ↓</a></nav>
+<article><small>Interactive portfolio &nbsp; / &nbsp; 01</small><h1>ECLIPSE</h1></article><footer><span>↓ Scroll to align</span><output>000%</output></footer></header></section>
+<main id="work"><small>Selected work</small><h2>Built by Ganesh.</h2><p>I make websites you can take apart and rebuild. Open a project to try it, then change the HTML to make it yours.</p>
+<a href="https://ganesh-umarane.github.io/buildwithganesh/villa.html">Vale House <i>Architecture ↗</i></a>
+<a href="https://ganesh-umarane.github.io/buildwithganesh/folio.html">Folio Studio <i>Portfolio ↗</i></a>
+<a href="https://www.instagram.com/build.withganesh/">Instagram <i>Follow ↗</i></a><button onclick="scrollTo(0,0)">Back to orbit ↑</button></main>
+<script>
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),stage=document.querySelector('section'),motion=matchMedia('(prefers-reduced-motion: reduce)');
+let pending=false;
+function paint(){
+ pending=false;
+ const w=canvas.clientWidth,h=canvas.clientHeight,d=Math.min(devicePixelRatio,2),p=motion.matches?1:Math.min(1,Math.max(0,-stage.getBoundingClientRect().top/(stage.offsetHeight-h)));
+ if(canvas.width!==Math.round(w*d)||canvas.height!==Math.round(h*d)){canvas.width=Math.round(w*d);canvas.height=Math.round(h*d)}
+ const x=w/2,y=h*.405,r=Math.min(w*.33,h*.247)*(.87+.13*p),tau=2*Math.PI;
+ ctx.setTransform(d,0,0,d,0,0);ctx.fillStyle='#030a09';ctx.fillRect(0,0,w,h);
+ let seed=27;function rand(){seed=seed*16807%2147483647;return seed/2147483647}
+ const halo=ctx.createRadialGradient(x,y,0,x,y,2.2*r);
+ ['#fffddb','#caffac','#58efa2','#179e71','#105645','#092722','#061512','#030a09'].forEach((c,i)=>halo.addColorStop([0,.43,.46,.49,.55,.66,.82,1][i],c));
+ ctx.fillStyle=halo;ctx.fillRect(0,0,w,h);
+ for(let j=0;j<1300;j++){ctx.fillStyle='rgba(201,255,232,'+rand()*.76+')';let size=rand()**4*2+.3;ctx.fillRect(rand()*w,(rand()*h+p*size*24)%h,size,size)}
+ ctx.save();ctx.translate(x,y);ctx.rotate(-.32+p*.45);
+ for(let j=0;j<120;j++){ctx.beginPath();ctx.ellipse(0,0,r*1.43,r*1.43,j*tau/120, j*tau/120,j*tau/120);let a=j*tau/120,b=j%5?1.46:1.51;ctx.moveTo(Math.sin(a)*r*1.43,Math.cos(a)*r*1.43);ctx.lineTo(Math.sin(a)*r*b,Math.cos(a)*r*b);ctx.strokeStyle='#baffd575';ctx.stroke()}
+ ctx.restore();
+ const mx=x-r*.52*(1-p)**2,my=y-r*.12*(1-p);
+ let orb=ctx.createRadialGradient(mx+r*.25,my+r*.27,0,mx,my,r);orb.addColorStop(0,'#020706');orb.addColorStop(.8,'#06100e');orb.addColorStop(.98,'#103229');orb.addColorStop(1,'#245342');ctx.fillStyle=orb;ctx.beginPath();ctx.arc(mx,my,r*.986,0,tau);ctx.fill();
+ for(let j=0;j<2300;j++){let a=rand()*tau,l=r*(1+rand()**4*.58);ctx.fillStyle='rgba(192,255,191,'+rand()*.55+')';ctx.fillRect(x+l*Math.cos(a),y+l*Math.sin(a),1,1)}
+ for(let j=0;j<7;j++){ctx.beginPath();ctx.moveTo(0,h);let noise=0;for(let k=0;k<=w+2;k+=2){noise=.94*noise+rand()*5-2.5;let u=k/w;ctx.lineTo(k,h*(.79+j*.044-.21*Math.abs(u-.5)*2+.032*Math.sin(u*14+j+p*j*.3)+.017*Math.sin(u*32+j))+noise)}ctx.lineTo(w,h);ctx.fillStyle=['#15453e','#0b3530','#082923','#061e19','#051713','#04100e','#040b0a'][j];ctx.fill()}
+ document.querySelector('output').value=String(Math.round(p*100)).padStart(3,'0')+'%';
+ document.querySelector('footer span').textContent=p>.99?'↓ View projects':'↓ Scroll to align'
+}
+function update(){if(!pending){pending=true;requestAnimationFrame(paint)}}
+addEventListener('resize',update);addEventListener('scroll',update,{passive:true});motion.addEventListener('change',update);paint()
+</script><aside style="padding:28px 6%;background:#14201e;color:#fff;font:14px/2 Arial;text-align:center"><style>aside a,aside a:first-of-type{display:inline-block;background:#eef4e9;color:#11251b;border-radius:30px;padding:10px 15px;margin:4px;font:bold 14px Arial}aside a:after{content:none}aside a:hover{background:#c6ff76}</style><a target="_blank" rel="noopener" href="https://wa.me/919620694005?text=Hi%20Ganesh%2C%20I%20would%20like%20a%20custom%20Eclipse%20Scroll%20portfolio.%0AProjects%2C%20colour%20and%20motion%3A%20%0ATimeline%3A%20">Create with me ↗</a><br>Custom pricing depends on requirements discussed via WhatsApp. Completed files arrive by email.</aside></html>

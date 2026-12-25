@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crumb. — Bakery demo by Ganesh</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;width:min(88%,1500px);background:#fff1db;color:#401909;font:16px Arial,sans-serif;min-height:100svh;display:flex;flex-direction:column}
+header,footer,nav,.row,.cta,.bag,label{display:flex;align-items:center;justify-content:space-between}
+header{height:94px;z-index:1}a,button{color:inherit;text-decoration:none}button,label{font:inherit;cursor:pointer;background:none;border:0;padding:0}nav{gap:3vw}nav button{min-height:44px}.logo{font:bold 44px Georgia,serif;letter-spacing:-.07em}.bag{border:1px solid;border-radius:30px;gap:8px;padding:10px 16px;font-weight:bold}
+main{position:relative;flex:1;display:flex;align-items:center;min-height:min(56vw,920px)}
+img{position:absolute;right:-5vw;width:min(56vw,920px);mask-image:radial-gradient(ellipse,black 58%,transparent 73%)}
+article{position:relative;padding:32px 0}h1,h2{font:normal min(12.6vw,210px)/.81 Georgia,serif;letter-spacing:-.095em;margin:0 0 34px -.05em}p{line-height:1.52}article p{font-size:clamp(16px,1.4vw,23px);margin-bottom:26px}
+.cta{background:#401909;color:white;border-radius:13px;font-weight:bold;min-height:62px;padding:0 27px;gap:36px;transition:transform .2s}.cta:hover{transform:translateY(-2px)}.cta:after{content:'→';font-size:24px}footer{padding:24px 0 34px;border-top:1px solid #40190944;font-size:14px}small{font:bold 12px monospace;text-transform:uppercase;letter-spacing:.1em}
+dialog{width:min(450px,94vw);background:#fff6e7;color:inherit;border:none;padding:32px;border-radius:24px}dialog::backdrop{background:#30140799;backdrop-filter:blur(5px)}h2{font-size:46px;letter-spacing:-.055em;margin:18px 0;line-height:1.05}dialog .cta{width:100%;margin:20px 0 0}dialog button:not(.cta){min-width:40px;min-height:40px}.close{font-size:24px}label{padding:16px 10px;border:1px solid #40190944;margin:8px 0;border-radius:12px;gap:10px}label:has(:checked){border-color:currentColor;background:#ffead0}input{accent-color:#401909}label b{margin-left:auto}.total{border-top:1px solid #40190955;padding-top:18px;margin-top:22px;font-weight:bold}.qty{gap:10px}.qty button{border:1px solid;border-radius:50%}.edit{text-decoration:underline;margin-top:6px}
+@media(max-width:740px){header{height:72px}.logo{font-size:32px}nav{font-size:14px}.bag{padding:8px 10px}main{flex-direction:column;justify-content:center;text-align:center}img{position:static;width:min(84vw,40svh)}article{padding:0 0 28px}h1{font-size:clamp(72px,20vw,110px);margin-bottom:16px}article p{margin:0 0 16px}.cta{margin:auto;min-height:52px}footer{flex-direction:column;gap:10px;padding:16px 0 32px}dialog{padding:22px 18px 30px}.row{font-size:14px}}
+</style><style>
+img,svg{-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none}
+body:after,dialog[open]:after{content:"© @build.withganesh";position:fixed;bottom:5px;right:8px;pointer-events:none;font:600 11px/1.4 Arial,sans-serif;color:inherit;opacity:.55;z-index:99}
+dialog[open]:after{position:absolute;right:16px}
+@media print{body>*{display:none!important}body:after{position:static;color:black;opacity:1}}
+</style><script>
+for(const type of ['dragstart','contextmenu'])document.addEventListener(type,e=>{if(e.target.closest('img,svg,.art,.sample'))e.preventDefault()})
+</script></head>
+<body><header><a class="logo" href="./crumb.html">Crumb.</a><nav><button data-go="shop">Shop</button><button data-go="story">Our story</button></nav>
+<button class="bag" data-go="bag" aria-label="Open bag"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor"><path d="M3 6H17L18 19H2Z M7 8V5a3 3 0 0 1 6 0V8"/></svg><span id="count">0</span></button></header>
+<main><img src="cookies.png" alt="A stack of chocolate chunk cookies with a melted chocolate centre and flakes of sea salt"><article><h1>Baked<br>today.</h1><p>Brown butter, dark chocolate chunks<br>and a pinch of flaky sea salt.</p><button class="cta" data-go="shop">Order cookies</button></article></main>
+<footer><small>Bakery demo · No real orders</small><a href="https://www.instagram.com/build.withganesh/">Design by <b>@build.withganesh ↗</b></a></footer>
+<dialog aria-labelledby="title"><div class="row"><small>Crumb. / Demo shop</small><button class="close" aria-label="Close" data-go="close">×</button></div><h2 id="title"></h2><div id="panel"></div></dialog>
+<script>
+const prices={3:349,6:649,12:1199},bag={3:0,6:0,12:0},sizes=Object.keys(prices),modal=document.querySelector('dialog'),panel=document.querySelector('#panel');
+const action=(go,label,cls='cta')=>`<button class="${cls}" data-go="${go}">${label}</button>`;
+document.addEventListener('click',e=>{
+let go=e.target.closest('[data-go]')?.dataset.go;
+if(!go)return;
+if(go==='close')return modal.close();
+if(go==='add'){bag[panel.querySelector('input:checked').value]++;go='bag'}
+if(/^[+-]/.test(go)){bag[go.slice(1)]+=go[0]==='+'?1:-1;go='bag'}
+if(go==='finish')sizes.forEach(k=>bag[k]=0);
+const count=sizes.reduce((n,k)=>n+bag[k],0);
+document.querySelector('#count').textContent=count;
+const rows=sizes.filter(k=>bag[k]).map(k=>`<p class="row"><b>${k} cookies · ₹${prices[k]}</b>${go==='bag'?`<span class="row qty"><button data-go="-${k}" aria-label="Remove one box of ${k}">−</button>${bag[k]}<button data-go="+${k}" aria-label="Add one box of ${k}">+</button></span>`:'× '+bag[k]}</p>`).join('')+'<div class="row total">Total <span>₹'+sizes.reduce((n,k)=>n+bag[k]*prices[k],0)+'</span></div>';
+const pages={
+story:['Our story','<p>Crumb started with a family argument. Crispy edges or a soft centre? We spent our Sundays testing batches until we got both.</p><p>Today we make just one cookie. We brown the butter, chop the chocolate by hand and finish each batch with sea salt.</p>'+action('shop','Choose a box')],
+shop:['Pick a box.','<p>Our signature chocolate chunk cookie.<br>Contains wheat, milk, egg and soy.</p>'+sizes.map(k=>`<label><input type="radio" name="box" value="${k}" ${k==='6'?'checked':''}>${k} cookies <b>₹${prices[k]}</b></label>`).join('')+action('add','Add to bag')],
+bag:['Your bag.',count?rows+action('checkout','Demo checkout')+action('shop','Add another box','edit'):'<p>Your bag is empty.</p>'+action('shop','Choose a box')],
+checkout:['Demo checkout',rows+'<p>Simulated pickup order. No payment will be taken and no cookies will be prepared.</p>'+action('finish','Finish demo')+action('bag','Edit bag','edit')],
+finish:['Demo complete.','<p>No real order was placed or payment taken.</p>'+action('close','Back to Crumb.')]};
+document.querySelector('#title').textContent=pages[go][0];panel.innerHTML=pages[go][1];if(!modal.open)modal.showModal();modal.querySelector('.close').focus();
+});
+</script><style>
+ #gw{position:fixed;z-index:999;bottom:max(14px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:4px;background:#171816f5;padding:5px;border:1px solid #ffffff35;border-radius:40px;box-shadow:0 6px 28px #0003;white-space:nowrap}
+ #gw a{display:block;color:#fff;font:600 14px/1 Arial;letter-spacing:0;padding:15px 17px;border-radius:30px;text-decoration:none}
+ #gw a:last-child{background:#caff54;color:#12130e}#gw a:hover{background:#fff;color:#111}
+ body{padding-bottom:90px!important}body:after{bottom:0!important}
+ @media(max-width:520px){#gw a{padding:14px 2.2vw;font-size:clamp(11px,3.2vw,14px)}#gw{gap:0}}
+ @media(min-width:781px){body:has(#save) main{height:calc(100dvh - 156px)}}
+ </style><div id="gw" role="group" aria-label="Crumb Bakery custom orders"><a target="_blank" rel="noopener" href="https://wa.me/919620694005?text=Hi%20Ganesh%21%20I%27d%20like%20a%20quote%20for%20a%20custom%20website%20based%20on%20Crumb%20Bakery.%0ABusiness%20or%20project%3A%20%0APages%20and%20features%3A%20%0APreferred%20timeline%3A%20">Create with me ↗</a></div><script>if(self!==top){let d=document.getElementById('gw');d.previousElementSibling.remove();d.remove()}</script></body></html>

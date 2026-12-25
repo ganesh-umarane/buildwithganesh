@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>404 No More — Websites by Ganesh</title>
+<meta name="description" content="Custom websites by Ganesh for creators, coaches and small businesses. Play with website demos and ask for a custom quote on WhatsApp."><meta name="theme-color" content="#0b0c0d"><link rel="canonical" href="https://ganesh-umarane.github.io/buildwithganesh/"><meta property="og:type" content="website"><meta property="og:url" content="https://ganesh-umarane.github.io/buildwithganesh/"><meta property="og:title" content="Websites by Ganesh"><meta property="og:description" content="Websites people can play with, for creators, coaches and small businesses."><meta property="og:image" content="https://ganesh-umarane.github.io/buildwithganesh/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box}
+:root{--lime:#c0fa49;--line:#303134;--muted:#b5b6bb;--bg:#0b0c0d;color-scheme:dark;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:#f6f6f2;font:16px/1.5 Arial,Helvetica,sans-serif}
+a,button{color:inherit;text-decoration:none;transition:color .2s,background .2s,transform .25s,border-color .2s}
+button{background:none;border:0;cursor:pointer;font:inherit;padding:0}
+button:focus-visible,a:focus-visible,canvas:focus-visible,summary:focus-visible{outline:2px solid var(--lime);outline-offset:5px}
+.wrap{width:min(88%,1400px);margin:auto}
+nav,footer,.flex,.brand,.btn,.actions,.tools,.switch,summary{display:flex;align-items:center}
+nav,footer,.flex,summary{justify-content:space-between}
+nav{height:94px;border-bottom:1px solid var(--line)}
+.brand{gap:10px;font-weight:900;line-height:.91;letter-spacing:-.04em;font-size:14px}
+.brand b{position:relative;font:bold italic 39px/1 Arial;letter-spacing:-.105em;padding-right:4px}
+.brand b:after{content:"";position:absolute;background:var(--lime);height:3px;inset:50% -3% auto;transform:rotate(-15deg)}
+.links{display:flex;gap:38px;color:#c8c8ca;font-size:15px}
+.links a:hover,.plain:hover,footer a:hover{color:var(--lime)}
+.btn{justify-content:center;gap:24px;padding:0 24px;min-height:54px;width:fit-content;border-radius:60px;background:var(--lime);color:#10120c;font-weight:600;font-size:15px}
+.btn:hover{background:#d4ff86;transform:translateY(-3px)}
+nav .btn{background:transparent;color:inherit;min-height:44px;border:1px solid #55565a;font-size:14px;gap:14px;padding:0 19px}
+nav .btn:hover{color:var(--bg)}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;flex:none}
+.hero{display:grid;grid-template-columns:50% 50%;position:relative;align-items:center;padding:clamp(50px,5.6vw,99px) 0}
+.intro{position:relative;z-index:1;pointer-events:none}
+.intro>*{pointer-events:auto}
+.hello{display:flex;gap:13px;align-items:center;font-size:clamp(18px,1.55vw,24px);letter-spacing:-.03em}
+.star{color:var(--lime);width:28px;height:28px;stroke-width:3.5}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(80px,9.9vw,164px);font-weight:500;line-height:.9;letter-spacing:-.072em;word-spacing:.065em;margin:28px 0 30px -.055em}
+em{color:var(--lime);font:italic 1.055em/.86 'Times New Roman',serif;letter-spacing:-.07em}
+p{color:var(--muted);font-size:clamp(17px,1.34vw,22px);line-height:1.58;max-width:47ch;letter-spacing:-.012em}
+.intro p{max-width:min(95%,43ch)}
+.actions{gap:32px;margin-top:34px;flex-wrap:wrap}
+.plain{display:inline-flex;gap:9px;align-items:center;font-size:15px}
+.plain svg{width:17px}
+.art{position:relative;aspect-ratio:1.08;isolation:isolate}
+.art:before{content:"";position:absolute;inset:-6%;background:radial-gradient(#45474c 1px,transparent 1.1px) center/22px 22px;mask-image:radial-gradient(ellipse,#000 30%,transparent 73%);z-index:-1}
+canvas,.still{position:absolute;width:96%;height:auto;left:2%;top:47%;transform:translateY(-50%);display:block;touch-action:pan-y;cursor:grab;user-select:none}
+canvas:active{cursor:grabbing}
+.still{pointer-events:none}
+.mark{position:absolute;color:#818287;font:19px monospace;pointer-events:none}
+.mark:nth-child(1){left:1%;top:3%}.mark:nth-child(2){right:1%;top:3%}.mark:nth-child(3){left:1%;bottom:3%}
+.tools{position:absolute;bottom:-4%;right:0;gap:13px}
+.label,.tools{font:500 12px/1.4 'Courier New',monospace;letter-spacing:.11em;text-transform:uppercase;color:var(--muted)}
+.label{display:flex;align-items:center;gap:14px}
+.label:before{content:"";width:28px;height:2px;background:var(--lime)}
+.tools button{display:grid;place-items:center;border-radius:50%;border:1px solid #484a4c;background:#121314;width:40px;height:40px}
+.tools button:hover{color:var(--lime);border-color:currentColor}
+[hidden]{display:none!important}
+section:not(.hero){padding:clamp(60px,7vw,106px) 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(48px,6vw,96px);line-height:1.03;letter-spacing:-.058em;font-weight:500;margin:22px 0}
+#work{scroll-margin-top:8px}
+.nav-actions,.gallery-head,.finder,.project-bottom,.project-title{display:flex;align-items:center;gap:14px}
+.nav-search,.finder button{display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:50%}
+.nav-search{border:1px solid #55565a}
+.nav-search:hover,.finder button[type=submit]{background:var(--lime);color:var(--bg);border-color:transparent}
+.gallery-head,.project-title,.project-bottom{justify-content:space-between}
+.gallery-head{margin:18px 0 26px;gap:24px}
+.gallery-head h2{margin:0;font-size:clamp(44px,4.9vw,78px)}
+.finder{width:min(42%,440px);padding:5px 5px 5px 20px;border:1px solid #4c4e50;border-radius:60px;background:#161719;gap:2px}
+.finder:focus-within{border-color:var(--lime)}
+.finder input{border:none;min-width:0;flex:1;background:none;color:white;outline:none;font:16px Arial}
+.finder input::placeholder{color:#b8b9be}
+.finder input::-webkit-search-cancel-button{display:none}
+.finder button[type=submit]:hover{background:#deff98}
+.finder button[type=reset]:hover{color:var(--lime)}
+#matches{font-size:15px;margin-bottom:20px}
+#matches:empty{display:none}
+#clearAll{color:var(--lime);text-decoration:underline;text-underline-offset:5px;margin-bottom:24px}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.project{display:flex;flex-direction:column;overflow:hidden;border-radius:22px;color:#401909;background:#fff1db;transition:transform .35s}
+.project img{display:block;width:100%;aspect-ratio:1.5;object-fit:cover;mask-image:linear-gradient(black 83%,transparent);transition:transform .55s}
+.project:hover{transform:translateY(-4px)}
+.project:hover img{transform:scale(1.045)}
+.project-body{padding:8px clamp(20px,1.8vw,30px) 24px;display:flex;flex-direction:column;flex:1}
+.project h3{font:normal clamp(36px,3.2vw,54px)/1.1 Georgia,serif;letter-spacing:-.065em}
+.project p{color:#634536;font-size:16px;margin:12px 0 22px;line-height:1.45}
+.project-bottom{margin-top:auto;border-top:1px solid #40190935;padding-top:16px;font-size:14px;font-weight:600}
+.project-bottom span{display:inline-flex;align-items:center;gap:6px}
+.project-bottom svg{width:16px;height:16px}
+.category{font:12px monospace;text-transform:uppercase;letter-spacing:.07em}
+@media(max-width:1040px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.gallery-head{align-items:stretch;flex-direction:column;gap:18px}.finder{width:100%;padding-left:14px}.nav-actions{gap:8px}.nav-search{width:40px;height:40px}.gallery{gap:16px}}
+@media(max-width:620px){.gallery{grid-template-columns:1fr}.project h3{font-size:clamp(34px,10vw,48px)}}
+.preview{margin:auto;background:#161719;border:1px solid #414247;padding:0;border-radius:22px;width:min(96vw,1250px);max-width:96vw;max-height:96dvh;color:#fff}
+.preview[open]{display:flex;flex-direction:column}
+.preview::backdrop{background:#050607e8;backdrop-filter:blur(9px)}
+body:has(.preview[open]){overflow:hidden}
+.bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:12px 20px;gap:10px}
+.bar strong{font-size:18px;letter-spacing:-.035em}
+.close{display:grid;place-items:center;justify-self:end;width:40px;height:40px;border:1px solid #555;border-radius:50%}
+.close:hover{color:var(--lime)}
+.switch{margin:0 auto;width:fit-content;background:#0b0c0d;border:1px solid #38393b;border-radius:50px;padding:4px}
+.switch button{padding:9px 18px;display:flex;align-items:center;gap:8px;font-size:14px;border-radius:50px}
+.switch button[aria-pressed=true]{background:var(--lime);color:#10120c}
+.switch svg{width:17px;height:17px}
+.stage{display:grid;place-items:center;overflow:hidden;height:min(73dvh,790px);margin:0 18px;background:radial-gradient(#343639,#101113);border-radius:14px;flex:none}
+.screen{position:relative;overflow:hidden;border-radius:15px;box-shadow:0 15px 36px #0005;background:#fff1db;width:100%;aspect-ratio:1.55}
+iframe{border:none;position:absolute;inset:0;transform-origin:top left;width:100%;height:100%;color-scheme:light}
+.preview .plain{align-self:center;padding:14px}
+
+.process{display:grid;grid-template-columns:42% 1fr;gap:5%}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;font-size:clamp(21px,2vw,31px);letter-spacing:-.04em;padding:24px 0;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:before{content:attr(data-n);color:var(--lime);font:14px monospace}
+summary:after{content:"+";margin-left:auto;font:26px Arial;color:var(--lime)}
+details[open] summary:after{content:"−"}
+details p{padding:0 0 26px 33px;font-size:17px}
+#contact{text-align:center;background:radial-gradient(ellipse 50% 60% at 50% 110%,#bbff4215,transparent)}
+#contact .label,#contact .actions{justify-content:center}
+#contact p{margin:auto}
+footer{flex-wrap:wrap;gap:12px 24px;padding:30px 0 46px;color:#bbb;font-size:14px;border-top:1px solid var(--line)}
+body:after{content:"© @build.withganesh";position:fixed;right:8px;bottom:5px;pointer-events:none;color:#fff;opacity:.48;mix-blend-mode:difference;font:600 11px Arial}
+img,svg,canvas{-webkit-user-drag:none;-webkit-touch-callout:none}
+@media(prefers-reduced-motion:no-preference){.intro>*{animation:rise .75s cubic-bezier(.22,.7,.2,1) backwards}.intro h1{animation-delay:.07s}.intro p{animation-delay:.14s}.intro .actions{animation-delay:.21s}body:has(.tools:not([hidden])) .star{animation:spin 25s linear infinite}body.paused:has(.tools:not([hidden])) .star{animation-play-state:paused}details[open] p,.show{animation:rise .52s ease-out backwards}@keyframes rise{from{opacity:0;transform:translateY(17px)}}@keyframes spin{to{transform:rotate(1turn)}}}
+@media(max-width:980px){.actions{gap:18px}.btn{padding:0 18px;gap:12px}.links{gap:22px}.tools{bottom:-7%}.intro p{font-size:17px}.process{display:block}.art{aspect-ratio:1}}
+@media(max-width:760px){.wrap{width:89%}nav{height:74px}.links{display:none}.brand b{font-size:32px}.brand{font-size:12px}nav .btn{min-height:40px}.hero{grid-template-columns:1fr;padding:46px 0 50px}.hello{font-size:18px}.star{width:23px;height:23px}h1{font-size:clamp(75px,19.6vw,126px);margin:21px 0 23px}.intro p{max-width:41ch}.actions{margin-top:25px;gap:19px}.art{width:min(100%,430px);margin:22px auto 0;aspect-ratio:1.04}.tools{bottom:-6%;font-size:10px}.btn,.plain{font-size:14px}.bar{display:flex;justify-content:space-between;padding:10px;gap:5px}.bar strong{display:none}.switch{margin:0}.switch button{padding:8px 10px;font-size:13px}.stage{margin:0 8px;height:min(75dvh,760px)}.preview{border-radius:17px}.screen{border-radius:9px}footer{font-size:12px}#contact .actions{flex-direction:column}summary{gap:10px}.screen{border-radius:10px}}
+@media(max-width:370px){.actions{gap:12px}.btn{padding:0 12px;gap:7px}.plain{gap:4px}.intro p{font-size:16px}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+@media print{body>*{display:none!important}body:after{color:black;opacity:1;position:static}}
+.project.folio{background:#f8f7ef;color:#171712}.folio p{color:#514d43}
+.demo-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center}
+.demo-links a:not([hidden]){display:inline-flex}
+.demo-links a[hidden]{display:none}
+.demo-links .extra{color:var(--lime)}
+@media(max-width:600px){.demo-links .plain{font-size:13px;padding:15px 7px}.demo-links .plain svg{display:none}}
+.project.vale{background:#e9e5d8;color:#242920}.vale p{color:#44483b}.vpic{width:100%;aspect-ratio:1.5;background:url(vale.jpg) 0 0/201% auto;mask-image:linear-gradient(black 85%,transparent)}
+.preview .stage{height:min(62dvh,760px)}.demo-links{padding:6px;gap:5px}.demo-links .plain{padding:9px;font-size:14px}.demo-links a[data-cta]{color:#0f1109;background:var(--lime);border-radius:30px;padding:11px 14px;font-weight:bold}
+@media(max-width:640px){.demo-links .plain{font-size:12px;padding:7px}.demo-links a[data-cta]{padding:9px}.preview .stage{height:56dvh}}
+
+/* Prices */
+.prices{border-top:1px solid var(--line);margin-top:34px}
+.price{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) auto auto;gap:18px clamp(20px,3.4vw,54px);align-items:center;padding:30px 0;border-bottom:1px solid var(--line)}
+.price h3{margin:0;font-size:clamp(27px,2.7vw,40px);line-height:1.05;font-weight:500;letter-spacing:-.05em}
+.price p,.terms{margin:0;color:var(--muted);font-size:16px;line-height:1.55;max-width:50ch}
+.price strong{font-size:clamp(28px,2.8vw,42px);font-weight:500;letter-spacing:-.05em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.price small{font-size:15px;letter-spacing:0;color:var(--muted)}
+.terms{margin-top:24px;max-width:72ch}
+@media(max-width:1040px){.price{grid-template-columns:minmax(0,1fr) auto}.price p{grid-column:1/-1;grid-row:2}.price .btn{grid-column:1/-1;justify-self:start}}
+</style></head>
+<body id="top">
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs><symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol></defs></svg>
+<nav class="wrap"><a class="brand" href="#top" aria-label="404 No More"><b>404</b> NO<br>MORE</a><div class="links"><a href="#work">Work</a><a href="#process">How it works</a><a href="#prices">Prices</a><a href="https://buildwithganesh.blogspot.com/">Blog</a><a href="#contact">Contact</a></div><div class="nav-actions"><a class="nav-search" href="#work" aria-label="Search demos" title="Search demos"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg></a><a class="btn" href="https://ig.me/m/build.withganesh">DM Ganesh <svg><use href="#arrow"/></svg></a></div></nav>
+<main class="wrap">
+<section class="hero">
+<div class="intro"><div class="hello"><svg class="star" viewBox="0 0 24 24"><path d="M12 0v24M0 12h24M3.5 3.5l17 17m0-17-17 17"/></svg>Hi, I’m Ganesh.</div>
+<h1>I build<br><em>websites.</em></h1>
+<p>I help creators, coaches and small businesses show what they do and make it easy for people to book, buy or get in touch.</p>
+<div class="actions"><a class="btn" href="start.html">Create with me <svg><use href="#arrow"/></svg></a><a class="plain" href="#work">See my work <svg viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a></div></div>
+<div class="art"><span class="mark">+</span><span class="mark">+</span><span class="mark">+</span>
+<img class="still" src="knot.png" alt="Chrome knot with lime reflections" width="960" height="960">
+<canvas hidden width="960" height="960" tabindex="0" aria-label="Chrome knot. Drag or use arrow keys to rotate."></canvas>
+<div class="tools" hidden><span>Drag to rotate</span><button id="motion" aria-label="Pause motion"></button></div></div>
+</section>
+<section id="work" aria-labelledby="demos-title"><div class="label">Selected work</div>
+<div class="gallery-head"><h2 id="demos-title">Website demos</h2>
+<form class="finder" role="search" aria-label="Website demos">
+<input type="search" id="query" placeholder="Search by name or category" aria-label="Search by name or category" aria-controls="gallery" autocomplete="off" maxlength="120">
+<button type="reset" hidden aria-label="Clear search"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+<button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg></button></form></div>
+<p role="status" id="matches"></p><button id="clearAll" hidden>Show all demos</button>
+<div id="gallery" class="gallery">
+<!-- Add one project link per published demo. Its heading, category, description, file name and keywords are searchable. -->
+<a class="project vale" href="./dabba.html" data-keywords="tiffin home food cloud kitchen restaurant meals lunch dal rice roti catering order whatsapp 3d scroll" aria-haspopup="dialog" aria-label="Preview Dabba"><img style="width:100%;aspect-ratio:1.5;object-fit:cover" alt="" src="dabba.jpg"><div class="project-body"><h3>Dabba</h3><p>Scroll to open a 3D tiffin, fill it with rice, dal and roti, then pick its colour.</p><div class="project-bottom"><span class="category">Tiffin and home food</span><span>View project <svg><use href="#arrow"/></svg></span></div></div></a>
+<a class="project vale" href="./noor.html" data-keywords="jewellery jewelry jeweller ring gold diamond wedding engagement shop luxury 3d scroll" aria-haspopup="dialog" aria-label="Preview Noor"><img style="width:100%;aspect-ratio:1.5;object-fit:cover" alt="" src="noor.jpg"><div class="project-body"><h3>Noor</h3><p>Watch a gold ring get made, set with a stone and placed in its box.</p><div class="project-bottom"><span class="category">Jewellery</span><span>View project <svg><use href="#arrow"/></svg></span></div></div></a>
+<a class="project vale" href="./daybreak.html" data-keywords="coffee cafe café coffee shop restaurant menu drinks latte order online food 3d cup interactive" aria-haspopup="dialog" aria-label="Preview Daybreak"><img style="width:100%;aspect-ratio:1.5;object-fit:cover" alt="" src="daybreak.jpg"><div class="project-body"><h3>Daybreak</h3><p>Spin a 3D cup, customise four signature drinks and build an order.</p><div class="project-bottom"><span class="category">Café menu</span><span>View project ↗</span></div></div></a>
+<a class="project vale" href="./lacquer.html" data-keywords="salon nail studio beauty parlour spa makeup hair booking appointment polish interactive" aria-haspopup="dialog" aria-label="Preview Lacquer"><img style="width:100%;aspect-ratio:1.5;object-fit:cover" alt="" src="lacquer.jpg"><div class="project-body"><h3>Lacquer</h3><p>Paint a set of nails, change the shape and finish, then pick a time.</p><div class="project-bottom"><span class="category">Salon booking</span><span>View project ↗</span></div></div></a>
+<a class="project vale" href="./saanjh.html" data-keywords="furniture home decor interiors interior design sofa chair lamp table store shop ecommerce e-commerce 3d configurator product customiser cart booking three.js" aria-haspopup="dialog" aria-label="Preview Saanjh"><img style="width:100%;aspect-ratio:1.5;object-fit:cover" alt="" src="saanjh.jpg"><div class="project-body"><h3>Saanjh</h3><p>Configure furniture in live 3D, then scroll to build a room around it.</p><div class="project-bottom"><span class="category">3D furniture store</span><span>View project ↗</span></div></div></a>
+<a class="project vale" href="./wind.html" data-keywords="coach coaching fitness gym trainer running personal trainer program plan booking interactive" aria-haspopup="dialog" aria-label="Preview Second Wind"><img style="width:100%;aspect-ratio:1.5;object-fit:cover" alt="" src="wind.jpg"><div class="project-body"><h3>Second Wind</h3><p>Pick a race and drag a runner up a training plan shaped like a hill.</p><div class="project-bottom"><span class="category">Coaching</span><span>View project ↗</span></div></div></a>
+<a class="project vale" href="./sipwave.html" data-keywords="shake milkshake smoothie juice bar drinks cafe café dessert ice cream fruit food menu order online shop store ecommerce" aria-haspopup="dialog" aria-label="Preview Sipwave"><img style="width:100%;aspect-ratio:1.5;object-fit:cover" alt="" src="sipwave.jpg"><div class="project-body"><h3>Sipwave</h3><p>Pick a fruit shake, choose size and sweetness, and fill a bag.</p><div class="project-bottom"><span class="category">Shake shop</span><span>View project ↗</span></div></div></a>
+<a class="project vale" href="./villa.html" data-keywords="architecture architect home builder construction house villa interiors real estate developer custom luxury" aria-haspopup="dialog" aria-label="Preview Vale House">
+<div class="vpic" role="img" aria-label="A contemporary villa at sunset"></div>
+<div class="project-body"><h3>Vale House</h3><p>Scroll through a hillside home and explore its spaces in an interactive gallery.</p><div class="project-bottom"><span class="category">Architecture</span><span>View project <svg><use href="#arrow"/></svg></span></div></div></a>
+<a class="project" href="./crumb.html" data-keywords="bakery baker cakes cookies chocolate food restaurant cafe café ecommerce e-commerce store shopping cart dessert" aria-haspopup="dialog" aria-label="Preview Crumb Bakery">
+<img loading="lazy" src="cookies.png" alt="" draggable="false">
+<div class="project-body"><h3>Crumb Bakery</h3><p>Explore a cookie shop with a working bag and simulated checkout.</p><div class="project-bottom"><span class="category">Online shop</span><span>View project <svg><use href="#arrow"/></svg></span></div></div></a>
+<a class="project vale" href="./forma.html" data-keywords="product launch landing page cassette tape player music audio retro gadget electronics hardware 3d rotate scroll story ecommerce brand" aria-haspopup="dialog" aria-label="Preview Tape Player"><img style="width:100%;aspect-ratio:1.5;object-fit:cover" alt="" src="forma.jpg"><div class="project-body"><h3>Tape Player</h3><p>Watch a 3D cassette player turn, then get the code from the shop.</p><div class="project-bottom"><span class="category">Product launch</span><span>View project ↗</span></div></div></a>
+<a class="project vale" href="./portfolio.html" data-keywords="personal portfolio developer designer creator resume about me 3d carousel dark mode interactive" aria-haspopup="dialog" aria-label="Preview Portfolio 3D"><img style="width:100%;aspect-ratio:1.5;object-fit:cover" alt="" src="portfolio.jpg"><div class="project-body"><h3>Portfolio 3D</h3><p>Flip through roles, pull the light cord and browse work in a 3D carousel.</p><div class="project-bottom"><span class="category">Personal portfolio</span><span>View project ↗</span></div></div></a>
+<a class="project vale" href="./relay.html" data-keywords="Link in bio linktree creator instagram" aria-haspopup="dialog" aria-label="Preview Relay"><img style="width:100%;aspect-ratio:1.5;object-fit:cover" alt="" src="relay.jpg"><div class="project-body"><h3>Relay</h3><p>Edit four links and export your own creator page.</p><div class="project-bottom"><span class="category">Link in bio</span><span>View project ↗</span></div></div></a>
+<a class="project folio" href="./folio.html" data-keywords="student internship portfolio builder free html css javascript source code personal resume no code template" aria-haspopup="dialog" aria-label="Preview Folio Studio">
+<img src="./folio-cover.jpg" alt="Arya Sen’s student portfolio with orange headphones" width="1050" height="700" style="height:auto">
+<div class="project-body"><h3>Folio Studio</h3><p>Build a student portfolio with your own projects and export it as a free HTML file.</p><div class="project-bottom"><span class="category">Free builder</span><span>View project <svg><use href="#arrow"/></svg></span></div></div></a>
+<a class="project vale" href="./eclipse.html" data-keywords="Scroll portfolio cinematic interactive eclipse" aria-haspopup="dialog" aria-label="Preview Eclipse"><img style="width:100%;aspect-ratio:1.5;object-fit:cover" alt="" src="eclipse.jpg"><div class="project-body"><h3>Eclipse</h3><p>Scroll to align an eclipse, then explore selected projects.</p><div class="project-bottom"><span class="category">Scroll portfolio</span><span>View project ↗</span></div></div></a>
+<a class="project vale" href="./snowpost.html" data-keywords="christmas xmas holiday festive greeting card e-card wish snow globe winter share whatsapp instagram story gift" aria-haspopup="dialog" aria-label="Preview Snowpost"><img style="width:100%;aspect-ratio:1.5;object-fit:cover" alt="" src="snowpost.jpg"><div class="project-body"><h3>Snowpost</h3><p>Shake a snow globe, write a Christmas wish and share it as a link or Story.</p><div class="project-bottom"><span class="category">Greeting card</span><span>View project ↗</span></div></div></a>
+<a class="project vale" href="./orbital.html" data-keywords="space planets solar system astronomy 3d globe mercury venus earth mars jupiter saturn uranus neptune science education interactive atlas" aria-haspopup="dialog" aria-label="Preview Orbital"><img style="width:100%;aspect-ratio:1.5;object-fit:cover" alt="" src="orbital.jpg"><div class="project-body"><h3>Orbital</h3><p>Turn all eight planets in 3D and compare their sizes.</p><div class="project-bottom"><span class="category">Interactive 3D</span><span>View project ↗</span></div></div></a>
+</div>
+<dialog class="preview" aria-label="Crumb Bakery preview"><div class="bar"><strong>Crumb Bakery</strong><div class="switch" role="group" aria-label="Preview size"><button aria-pressed="true"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4m-5 0h10"/></svg>Desktop</button><button aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 19h4"/></svg>Mobile</button></div><button class="close" aria-label="Close preview" autofocus><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+<div class="stage"><div class="screen"><iframe title="Interactive Crumb Bakery shop"></iframe></div></div>
+<div class="demo-links"><a class="plain" href="./crumb.html" target="_blank" rel="noopener">Open live demo <svg><use href="#arrow"/></svg></a><a class="extra plain" href="./Folio-Studio.html" target="_blank" rel="noopener" hidden>Build yours</a><a class="plain" data-source download>Free demo code ↓</a><a class="plain" data-html download>HTML ↓</a><a class="plain" data-cta target="_blank" rel="noopener">Create with me ↗</a><a class="plain" data-request target="_blank" rel="noopener" hidden>Request code ↗</a></div></dialog></section>
+<section class="process" id="process"><div><div class="label">Process</div><h2>How it works</h2></div><div>
+<details open><summary data-n="01">Tell me about your brand.</summary><p>Send your business name, what you offer and what you want visitors to do.</p></details>
+<details><summary data-n="02">See your homepage.</summary><p>You get a price in your own project room, then a preview of your homepage. You pay only if you like it.</p></details>
+<details><summary data-n="03">Get your files.</summary><p>I’ll build and test your site, then email you the complete package.</p></details>
+</div></section>
+<section id='prices'><style>.price .off{display:table;margin:0 0 6px auto;padding:3px 10px;border-radius:20px;background:#c0fa49;color:#10120c;font-size:14px;line-height:1.4;letter-spacing:0}.price s{margin-right:10px;font-size:.62em;font-weight:500;opacity:.65}</style>
+<div class='label'>Prices</div><h2>Clear prices, in rupees</h2>
+<div class='prices'>
+<div class='price'><h3>Chrome artwork</h3><p>Draw one line and get it as 3D chrome: a transparent PNG and a looping video. Download both as soon as your payment is confirmed.</p><strong>₹499</strong><a aria-label='Draw your chrome artwork' class='btn' href='https://buildwithganesh.blogspot.com/#sketch'>Draw it <svg aria-hidden='true'><use href='#arrow'/></svg></a></div>
+<div class='price'><h3>One page</h3><p>One custom page with your photos, prices, map and a WhatsApp button. Ready 7 days after I have your text and photos.</p><strong><b class='off'>25% off</b><s>₹7,999</s><small>from</small> ₹5,999</strong><a aria-label='Start: One page' class='btn' href='https://ganesh-umarane.github.io/buildwithganesh/start.html#pack=one'>Start this <svg aria-hidden='true'><use href='#arrow'/></svg></a></div>
+<div class='price'><h3>Business site</h3><p>Up to five custom pages, with an enquiry or booking request form that opens WhatsApp. Ready 14 days after I have your text and photos.</p><strong><b class='off'>27% off</b><s>₹17,999</s><small>from</small> ₹12,999</strong><a aria-label='Start: Business site' class='btn' href='https://ganesh-umarane.github.io/buildwithganesh/start.html#pack=biz'>Start this <svg aria-hidden='true'><use href='#arrow'/></svg></a></div>
+<div class='price'><h3>Play with it</h3><p>An interactive or 3D site, like Daybreak or Saanjh, built around your product. We agree the timeline first.</p><strong><b class='off'>28% off</b><s>₹34,999</s><small>from</small> ₹24,999</strong><a aria-label='Start: Play with it' class='btn' href='https://ganesh-umarane.github.io/buildwithganesh/start.html#pack=play'>Start this <svg aria-hidden='true'><use href='#arrow'/></svg></a></div>
+</div>
+<p class='terms'>Every website works on phones and includes two rounds of changes. Domain names, paid hosting and paid tools are extra. You get the exact price in writing, and see a preview of your website, before you pay anything.</p>
+</section>
+<section id="contact"><div class="label">Custom websites</div><h2>Let’s build <em>yours.</em></h2><p>Custom websites start at ₹5,999. Tell me about your business once, and I’ll send you one exact price. I’ll email the finished website and source files to you.</p><div class="actions"><a class="btn" href="start.html">Start my project <svg><use href="#arrow"/></svg></a><a class="plain" href="https://www.instagram.com/build.withganesh/">@build.withganesh</a></div></section></main>
+<footer class="wrap"><span>404 No More · Ganesh</span><a href="https://razorpay.me/@ganeshumarane" target="_blank" rel="noopener">Pay an agreed quote</a><a href="https://www.buildwithganesh.in/p/terms.html">Terms and refunds</a><a href="#top">Back to top ↑</a></footer>
+<script>
+const $=s=>document.querySelector(s),reduce=matchMedia('(prefers-reduced-motion: reduce)');
+for(const type of ['dragstart','contextmenu'])document.addEventListener(type,e=>{if(e.target.closest('img,svg,.art,.project'))e.preventDefault()});
+const modes=document.querySelectorAll('.switch button'),stage=$('.stage'),frame=$('iframe'),screenBox=$('.screen');
+const modal=$('.preview'),gallery=$('#gallery'),input=$('#query'),form=$('.finder');
+let phone=innerWidth<761,card;
+const normalize=text=>text.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const catalog=Array.from(gallery.querySelectorAll('.project'),link=>({
+ link,terms:normalize([link.querySelector('h3').textContent,link.querySelector('.category')?.textContent,link.querySelector('p')?.textContent,link.dataset.keywords,link.getAttribute('href')].join(' '))
+}));
+function filter(){
+ const words=normalize(input.value).split(' ').filter(Boolean);
+ let count=0;
+ for(const item of catalog){
+  item.link.hidden=!words.every(word=>item.terms.includes(word));
+  if(!item.link.hidden)count++;
+ }
+ $('.finder button[type=reset]').hidden=!input.value;
+ $('#clearAll').hidden=count>0;
+ $('#matches').textContent=!words.length?'':count?count+(count===1?' demo found':' demos found'):'No matching demos. Try a different name or category.';
+}
+function focusSearch(){input.focus({preventScroll:true});input.select();$('#work').scrollIntoView({block:'start'})}
+$('.nav-search').onclick=e=>{if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();focusSearch()}};
+input.oninput=filter;
+form.onsubmit=e=>{e.preventDefault();filter();input.blur();$('#work').scrollIntoView({block:'start'})};
+form.onreset=e=>{e.preventDefault();input.value='';filter();input.focus({preventScroll:true})};
+$('#clearAll').onclick=()=>form.reset();
+window.addEventListener('pageshow',filter);
+gallery.addEventListener('click',e=>{
+ const link=e.target.closest('a.project');
+ if(!link||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||!modal.showModal)return;
+ e.preventDefault();
+ card=link;
+ const title=link.querySelector('h3').textContent;
+ modal.setAttribute('aria-label',title+' preview');
+ $('.bar strong').textContent=title;
+ $('.preview .plain').href=link.href;
+ document.querySelectorAll('.demo-links .extra').forEach(a=>a.hidden=!link.classList.contains('folio'));
+ const dest={"dabba":["https://wa.me/919620694005?text=Hi%20Ganesh%21%20I%20want%20a%20food%20website%20like%20Dabba.%0AMy%20business%3A%20%0ATimeline%3A%20"],"noor":["https://wa.me/919620694005?text=Hi%20Ganesh%21%20I%20want%20a%20jewellery%20website%20like%20Noor.%0AMy%20business%3A%20%0ATimeline%3A%20"],"lacquer":["https://wa.me/919620694005?text=Hi%20Ganesh%21%20I%20want%20a%20salon%20website%20like%20Lacquer.%0AMy%20business%3A%20%0ATimeline%3A%20"],"wind":["https://wa.me/919620694005?text=Hi%20Ganesh%21%20I%20want%20a%20coaching%20website%20like%20Second%20Wind.%0AMy%20business%3A%20%0ATimeline%3A%20"],"forma":["https://wa.me/919620694005?text=Hi%20Ganesh%2C%20I%20would%20like%20a%20custom%203D%20product%20page%20like%20Tape%20Player.%0AProduct%2C%20content%20and%20colours%3A%20%0ATimeline%3A%20","","","https://wa.me/919620694005?text=Hi%20Ganesh%2C%20I%20would%20like%20to%20request%20the%20code%20for%20the%20Tape%20Player%20demo.%0AMy%20name%3A%20%0AMy%20email%3A%20"],"snowpost":["https://wa.me/919620694005?text=Hi%20Ganesh%2C%20I%20would%20like%20a%20custom%20Snowpost%20greeting%20page.%0AOccasion%2C%20message%20and%20style%3A%20%0ATimeline%3A%20"],"saanjh":["https://wa.me/919620694005?text=Hi%20Ganesh%2C%20I%20would%20like%20a%20custom%20Saanjh%203D%20furniture%20store%20website.%0AProducts%2C%20content%20and%20colours%3A%20%0ATimeline%3A%20","","","https://wa.me/919620694005?text=Hi%20Ganesh%2C%20I%20would%20like%20to%20buy%20the%20code%20for%20the%20Saanjh%20demo.%0AMy%20name%3A%20%0AMy%20email%3A%20"],"portfolio":["https://wa.me/919620694005?text=Hi%20Ganesh%2C%20I%20would%20like%20a%20custom%203D%20portfolio%20website.%0AAbout%20me%2C%20projects%20and%20colours%3A%20%0ATimeline%3A%20","","","https://wa.me/919620694005?text=Hi%20Ganesh%2C%20I%20would%20like%20to%20buy%20the%20code%20for%20the%20Portfolio%203D%20demo.%0AMy%20name%3A%20%0AMy%20email%3A%20"],"sipwave":["https://wa.me/919620694005?text=Hi%20Ganesh%2C%20I%20would%20like%20a%20custom%20Sipwave%20shake%20shop%20website.%0AMenu%2C%20content%20and%20colours%3A%20%0ATimeline%3A%20","","","https://wa.me/919620694005?text=Hi%20Ganesh%2C%20I%20would%20like%20to%20buy%20the%20code%20for%20the%20Sipwave%20demo.%0AMy%20name%3A%20%0AMy%20email%3A%20"],"daybreak":["https://wa.me/919620694005?text=Hi%20Ganesh%2C%20I%20would%20like%20a%20custom%20Daybreak%20caf%C3%A9%20website.%0AMenu%2C%20content%20and%20colours%3A%20%0ATimeline%3A%20","","","https://wa.me/919620694005?text=Hi%20Ganesh%2C%20I%20would%20like%20to%20buy%20the%20code%20for%20the%20Daybreak%20demo.%0AMy%20name%3A%20%0AMy%20email%3A%20"],"orbital":["https://wa.me/919620694005?text=Hi%20Ganesh%2C%20I%20would%20like%20a%20custom%20Orbital%20Planetary%20atlas.%0AWorlds%2C%20content%20and%20colours%3A%20%0ATimeline%3A%20","","","https://wa.me/919620694005?text=Hi%20Ganesh%2C%20I%20would%20like%20to%20buy%20the%20code%20for%20the%20Orbital%20demo.%0AMy%20name%3A%20%0AMy%20email%3A%20"],"eclipse":["https://wa.me/919620694005?text=Hi%20Ganesh%2C%20I%20would%20like%20a%20custom%20Eclipse%20Scroll%20portfolio.%0AProjects%2C%20colour%20and%20motion%3A%20%0ATimeline%3A%20"],"relay":["https://wa.me/919620694005?text=Hi%20Ganesh%2C%20I%20would%20like%20a%20custom%20Relay%20Link%20in%20bio.%0AProfile%2C%20links%20and%20colours%3A%20%0ATimeline%3A%20"],"villa": ["https://wa.me/919620694005?text=Hi%20Ganesh%21%20I%27d%20like%20a%20quote%20for%20a%20custom%20website%20based%20on%20Vale%20House.%0ABusiness%20or%20project%3A%20%0APages%20and%20features%3A%20%0APreferred%20timeline%3A%20"], "crumb": ["https://wa.me/919620694005?text=Hi%20Ganesh%21%20I%27d%20like%20a%20quote%20for%20a%20custom%20website%20based%20on%20Crumb%20Bakery.%0ABusiness%20or%20project%3A%20%0APages%20and%20features%3A%20%0APreferred%20timeline%3A%20"], "folio": ["https://wa.me/919620694005?text=Hi%20Ganesh%21%20I%27d%20like%20a%20quote%20for%20a%20custom%20website%20based%20on%20Folio%20Studio.%0ABusiness%20or%20project%3A%20%0APages%20and%20features%3A%20%0APreferred%20timeline%3A%20"], "Folio-Studio": ["https://wa.me/919620694005?text=Hi%20Ganesh%21%20I%27d%20like%20a%20quote%20for%20a%20custom%20website%20based%20on%20Folio%20Studio%20Builder.%0ABusiness%20or%20project%3A%20%0APages%20and%20features%3A%20%0APreferred%20timeline%3A%20"], "index": ["https://wa.me/919620694005?text=Hi%20Ganesh%21%20I%27d%20like%20a%20quote%20for%20a%20custom%20website%20based%20on%20404%20No%20More.%0ABusiness%20or%20project%3A%20%0APages%20and%20features%3A%20%0APreferred%20timeline%3A%20"]}[link.getAttribute('href').slice(2,-5)];
+ $('.demo-links [data-cta]').href='start.html#like='+encodeURIComponent(title);for(const [sel,file] of [['[data-source]',dest[1]],['[data-html]',dest[2]],['[data-request]',dest[3]]]){const a=$('.demo-links '+sel);a.hidden=!file;if(file)a.href=file}
+ frame.title=title+' interactive demo';
+ modal.showModal();
+ if(frame.src!==card.href)frame.src=card.href;
+ resizePreview();
+ if(!reduce.matches)modal.animate([{opacity:0,transform:'translateY(14px) scale(.985)'},{opacity:1,transform:'none'}],{duration:260,easing:'ease-out'});
+});
+$('.close').onclick=()=>modal.close();
+modal.addEventListener('click',e=>{
+ if(e.target!==modal)return;
+ const r=modal.getBoundingClientRect();
+ if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close();
+});
+modal.onclose=()=>card.focus({preventScroll:true});
+function resizePreview(){
+if(!modal.open)return;
+const w=phone?390:1280,h=phone?844:840,s=Math.min(stage.clientWidth/w,stage.clientHeight/h,1.12);
+Object.assign(screenBox.style,{width:w*s+'px',height:h*s+'px'});
+Object.assign(frame.style,{width:w+'px',height:h+'px',transform:'scale('+s+')'});
+modes.forEach((b,i)=>b.setAttribute('aria-pressed',!!i===phone))}
+modes.forEach((b,i)=>b.onclick=()=>{phone=!!i;resizePreview();if(!reduce.matches)screenBox.animate([{opacity:.4,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:350})});
+resizePreview();new ResizeObserver(resizePreview).observe(stage);
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}));
+document.querySelectorAll('section:not(.hero)').forEach(e=>observer.observe(e));
+</script>
+<script src="knot.js"></script><style>
+ #gw{position:fixed;z-index:999;bottom:max(14px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:4px;background:#171816f5;padding:5px;border:1px solid #ffffff35;border-radius:40px;box-shadow:0 6px 28px #0003;white-space:nowrap}
+ #gw a{display:block;color:#fff;font:600 14px/1 Arial;letter-spacing:0;padding:15px 17px;border-radius:30px;text-decoration:none}
+ #gw a:last-child{background:#caff54;color:#12130e}#gw a:hover{background:#fff;color:#111}
+ body{padding-bottom:90px!important}body:after{bottom:0!important}
+ @media(max-width:520px){#gw a{padding:14px 2.2vw;font-size:clamp(11px,3.2vw,14px)}#gw{gap:0}}
+ @media(min-width:781px){body:has(#save) main{height:calc(100dvh - 156px)}}
+ </style><div id="gw" role="group" aria-label="Start a website"><a href="https://buildwithganesh.blogspot.com/#sketch">Draw my website ↗</a><a href="start.html">Create with me ↗</a></div><script>if(self!==top){let d=document.getElementById('gw');d.previousElementSibling.remove();d.remove()}</script></body></html>
