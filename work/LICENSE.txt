@@ -1,0 +1,14 @@
+Copyright (c) 2027 Ganesh Umarane, 404 No More (https://www.buildwithganesh.in)
+All rights reserved.
+
+This notice covers the videos and pictures in this folder: ostrel, creme,
+aurel and velore. They show website concepts for made-up brands.
+You may watch them. You may not copy, download, edit, republish, sell or
+reuse them, or the designs they show, without written permission.
+
+The car in ostrel.mp4 and ostrel.jpg is the exception. It is adapted from
+"Car Concept" by Eric Chadwick, (c) 2024 Darmstadt Graphics Group GmbH,
+licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+Changes: logos removed; paint, parts and textures changed.
+The car remains available under that licence.
